@@ -2,9 +2,8 @@ import mysql.connector
 
 def get_connection():
     return mysql.connector.connect(
-        host="acela.proxy.rlwy.net",
-        port=14633,
+        host="localhost",
         user="root",
-        password="vvvwjGTizyfJFsNENCikUZtZAIzwXflg",
-        database="railway"
+        password="",   # إذا عندك password ضعها هنا
+        database="smartgrid_db"
     )
